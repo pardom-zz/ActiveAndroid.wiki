@@ -61,7 +61,7 @@ The configuration strings for my project look like this
 
 		...
 
-		<meta-data android:name="AA_DB_NAME" android:value="Pickrand.db" />
+		<meta-data android:name="AA_DB_NAME" android:value="Pickrand" />
 		<meta-data android:name="AA_DB_VERSION" android:value="5" />
 
 	</application>
