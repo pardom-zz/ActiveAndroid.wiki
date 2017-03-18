@@ -74,7 +74,7 @@ You can set indexes on specified columns by setting `index = true` in the Column
 	public String category;
 ```
 
-This will create a query on both columns
+This will create an index on both columns.
 
 ### Speeding up application startup
 
